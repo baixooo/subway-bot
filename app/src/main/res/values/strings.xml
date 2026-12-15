@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Subway NoCoin Bot</string>
+    <string name="accessibility_service_description">Bot que joga Subway Surfers automaticamente no modo No-Coin. Ative este serviço para permitir que o bot controle os gestos.</string>
+    <string name="status_stopped">PARADO</string>
+    <string name="status_running">RODANDO</string>
+    <string name="mode_safe">SEGURO</string>
+    <string name="mode_aggressive">AGRESSIVO</string>
+</resources>
